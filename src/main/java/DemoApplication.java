@@ -14,6 +14,6 @@ public class DemoApplication {
 
     @GetMapping("/")
     public String home() {
-        return "GitOps OK";
+        return "GitOps has been changed";
     }
 }
